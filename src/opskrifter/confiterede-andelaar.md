@@ -10,6 +10,7 @@ tags:
 relaterede:
   - juleand-langtidsstegt
   - andesovs-hurtig
+  - andesovs
 ingredienser:
   - 4 andelår med overlår (ca. 1,2 kg)
   - 20 g groft salt (16 g pr. kg lår)
@@ -61,6 +62,8 @@ ingredienser:
 - **Hold fedtet under 100 °C.** Kommer det højere op, steger lårene i stedet
   for at confitere, og kødet bliver tørt og trevlet. Stiger temperaturen, så
   træk gryden halvt af blusset frem for at skrue ned.
+- **Mit komfur: trin 1,5-2 af 9.** Med gryden centreret på blusset og låget
+  på klem holder det fedtet omkring 90 °C. Trin 2,5 er for meget.
 - **Find det rigtige trin.** Tjek temperaturen hvert kvarter den første halve
   time, og derefter hver halve time. På induktion svinger den lidt ved lave
   trin. Det gør ikke noget, så længe den holder sig mellem 85 og 95 °C.
