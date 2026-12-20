@@ -7,6 +7,9 @@ sværhedsgrad: Nem
 tags:
   - Jul
   - And
+relaterede:
+  - andesovs-hurtig
+  - confiterede-andelaar
 ingredienser:
   - 1 and, ca. 3,2 kg
   - 2 æbler
