@@ -111,7 +111,7 @@ Installér app). Den åbner så uden browserkrom og virker offline.
 cd src/ikoner
 for s in 192 512; do magick -background none -density 384 ikon.svg -resize ${s}x${s} ikon-$s.png; done
 magick -background none -density 384 ikon.svg -resize 180x180 apple-touch-icon.png
-magick -background none -density 384 ikon.svg -resize 410x410 -gravity center -background '#9a3b1e' -extent 512x512 ikon-maskable-512.png
+magick -background none -density 384 ikon.svg -resize 410x410 -gravity center -background '#1f3a68' -extent 512x512 ikon-maskable-512.png
 ```
 
 Alle stier i manifest og service worker går gennem `url`-filtret, så
