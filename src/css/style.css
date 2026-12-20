@@ -3,13 +3,13 @@
    overskriver kun de variable der skal skifte.
    --------------------------------------------------------------- */
 :root {
-  --papir: #faf7f2;
-  --kort: #fffdfa;
-  --blæk: #26221d;
-  --blæk-dæmpet: #6b6459;
-  --streg: #e3dbcf;
-  --accent: #9a3b1e;
-  --accent-dæmpet: #f2e5df;
+  --papir: #fbfaf6;
+  --kort: #ffffff;
+  --blæk: #1c2330;
+  --blæk-dæmpet: #5d6675;
+  --streg: #dfe1e0;
+  --accent: #1f3a68;
+  --accent-dæmpet: #e6ebf3;
 
   --bredde: 46rem;
   --radius: 10px;
@@ -24,13 +24,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --papir: #1a1816;
-    --kort: #232019;
-    --blæk: #ece6dd;
-    --blæk-dæmpet: #a49b8d;
-    --streg: #3a352d;
-    --accent: #e08a63;
-    --accent-dæmpet: #332721;
+    --papir: #12161d;
+    --kort: #1a2029;
+    --blæk: #e6e9ee;
+    --blæk-dæmpet: #98a2b1;
+    --streg: #2c3441;
+    --accent: #8fb0e6;
+    --accent-dæmpet: #1f2a3d;
   }
 }
 
