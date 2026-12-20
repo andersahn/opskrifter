@@ -9,6 +9,7 @@ tags:
   - And
 relaterede:
   - andesovs-hurtig
+  - andesovs
   - confiterede-andelaar
 ingredienser:
   - 1 and, ca. 3,2 kg

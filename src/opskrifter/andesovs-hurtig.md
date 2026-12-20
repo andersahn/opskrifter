@@ -9,6 +9,7 @@ tags:
   - And
   - Saucer
 relaterede:
+  - andesovs
   - juleand-langtidsstegt
   - confiterede-andelaar
 ingredienser:
