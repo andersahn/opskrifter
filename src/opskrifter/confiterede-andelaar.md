@@ -71,8 +71,7 @@ ingredienser:
   Kolde lår skal varmes igennem før de sprødes: en times tid ved 75 °C, eller
   20 minutter ved 150 °C.
 - **Spar på fedtet.** Jo tættere gryden passer, jo mindre fedt skal der til.
-  Fedtklumper og overskydende skind fra hele ænder kan smeltes af i en gryde
-  ved lav varme og bruges her.
+  Fedtet kan også smeltes af fra en hel and, se nedenfor.
 - **Gem fedtet.** Si det varmt i et rent glas, uden den brune saft i bunden.
   Det holder i månedsvis på køl og er godt til at stege kartofler i. Det er
   saltet, så smag til.
@@ -80,3 +79,27 @@ ingredienser:
   vær forsigtig med saltet.
 - **Lår fra dåse** er allerede confiteret. Varm dåsen let, så fedtet bliver
   flydende, løft lårene op, og gå direkte til trin 7.
+
+## Andefedt fra en hel and
+
+Fedt og løst skind fra en hel and kan smeltes af og bruges til confiten. En
+berberiand giver 75-125 g, en pekingand typisk det dobbelte.
+
+1. **Skær fedtet fra.** Træk de to bløde fedtklumper ud af bughulen ved gumpen.
+   Klip halsskindet og det løse skind omkring åbningerne af med en køkkensaks.
+
+2. **Rens gumpen.** Skær gumpen af lige bag halebenet. Oven på den sidder
+   fedtkirtlen, to små gullige knopper under skindet. Skær den væk med en kile
+   og smid den ud, for den giver en harsk smag. Kassér hele gumpen, hvis du er
+   i tvivl.
+
+3. **Skær i stykker.** Skær fedt og skind i stykker på ca. 2 cm.
+
+4. **Smelt af.** Kom det i en lille gryde med ½ dl vand og sæt den på svag
+   varme i 45-60 minutter. Rør en gang imellem. Det skal syde stille, og
+   fedtet må ikke blive brunt.
+
+5. **Si fedtet.** Det er færdigt, når fedtet er klart, boblerne er små, og
+   skindstykkerne er gyldne og sprøde. Si det gennem en fin si i et rent glas.
+
+De sprøde skindstykker er gode med lidt salt.
