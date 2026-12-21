@@ -48,8 +48,15 @@ ingredienser:
 
    Vend lårene midtvejs, hvis de ikke er helt dækket.
 
-6. **Tjek at de er møre.** Et spyd skal glide igennem uden modstand, og kødet
-   skal begynde at slippe benet. Giv dem ellers 20-30 minutter mere.
+6. **Tjek at de er møre.** Tiden er kun et pejlemærke. Lårene er færdige, når:
+   - en kødnål glider ind i det tykkeste af overlåret, tæt ved benet, som i
+     blødt smør,
+   - kødet og skindet har trukket sig op ad underlårsbenet, så benenden
+     stikker fri,
+   - leddet giver efter, når du vrider forsigtigt i benenden.
+
+   Giv dem ellers 20 minutter mere og tjek igen. De tåler en halv time for
+   meget, men bliver seje ved benet, hvis de får for lidt.
 
 7. **Sprød skindet.** Løft lårene forsigtigt op og læg dem på en bageplade med
    skindsiden opad. Giv dem 15-20 minutter ved 200 °C, til skindet er gyldent
@@ -62,13 +69,15 @@ ingredienser:
 - **Hold fedtet under 100 °C.** Kommer det højere op, steger lårene i stedet
   for at confitere, og kødet bliver tørt og trevlet. Stiger temperaturen, så
   træk gryden halvt af blusset frem for at skrue ned.
-- **Mit komfur: trin 1,5-2 af 9.** Med gryden centreret på blusset og låget
-  på klem holder det fedtet omkring 90 °C. Trin 2,5 er for meget.
+- **Mit komfur: trin 2 af 9.** Med gryden centreret på blusset og låget på
+  klem ligger fedtet omkring 90 °C, men induktionen svinger, så der skal
+  justeres lidt op og ned undervejs. En tung støbejernsgryde holder
+  temperaturen mere stabil.
 - **Find det rigtige trin.** Tjek temperaturen hvert kvarter den første halve
   time, og derefter hver halve time. På induktion svinger den lidt ved lave
   trin. Det gør ikke noget, så længe den holder sig mellem 85 og 95 °C.
 - **Ved 85 °C tager det længere.** Regn med 3½ time, hvis du ligger i den lave
-  ende.
+  ende, eller hvis temperaturen svinger meget. På komfuret tog de godt 3 timer.
 - **Lav dem i forvejen.** Lad lårene køle af i fedtet, sørg for at de er helt
   dækket, og sæt dem i køleskabet. Så holder de flere dage og bliver kun bedre.
   Kolde lår skal varmes igennem før de sprødes: en times tid ved 75 °C, eller
@@ -77,7 +86,8 @@ ingredienser:
   Fedtet kan også smeltes af fra en hel and, se nedenfor.
 - **Gem fedtet.** Si det varmt i et rent glas, uden den brune saft i bunden.
   Det holder i månedsvis på køl og er godt til at stege kartofler i. Det er
-  saltet, så smag til.
+  saltet, så smag til. Fedt, der er spædet op med olie, bliver ikke helt fast
+  i køleskabet. Det kan bruges på samme måde.
 - **Den brune saft** i bunden af gryden er meget smag. Brug den i sovsen, men
   vær forsigtig med saltet.
 - **Lår fra dåse** er allerede confiteret. Varm dåsen let, så fedtet bliver
