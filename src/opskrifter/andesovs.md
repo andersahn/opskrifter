@@ -2,7 +2,7 @@
 titel: Andesovs på hjemmekogt fond
 beskrivelse: Den store andesovs til juleaften. Fond på ovnbrunede andeben, indmad og rødvin, jævnet som velouté og smagt til med fløde og gastrik.
 tid: ca. 4 timer, heraf 45 minutters arbejde
-portioner: ca. 1,2 liter, 8 personer
+portioner: ca. 2 liter, 14 personer
 sværhedsgrad: Middel
 tags:
   - Jul
@@ -13,21 +13,21 @@ relaterede:
   - juleand-langtidsstegt
   - confiterede-andelaar
 ingredienser:
-  - vinger, hals, hjerte og krås fra 2 ænder, plus skrog hvis ænderne er skåret ud
-  - 3 store løg
-  - 2 gulerødder
-  - ½ knoldselleri
-  - 2 porrer
-  - 5-6 hele nelliker
-  - 8-10 hele peberkorn
-  - 1 suppevisk af porretop, timian, persillestilke og 2 laurbærblade
-  - 3 dl rødvin til fonden
-  - ca. 2½ liter vand
-  - 30 g smør
-  - 30 g hvedemel
-  - 2 dl piskefløde
+  - vinger, hals, hjerte og krås fra 2-4 ænder, plus skrog hvis ænderne er skåret ud
+  - 5 store løg
+  - 4 gulerødder
+  - 1 lille knoldselleri
+  - 4 porrer
+  - 8-10 hele nelliker
+  - 15 hele peberkorn
+  - 1 suppevisk af porretop, timian, persillestilke og 3 laurbærblade
+  - 5 dl rødvin til fonden
+  - 4-4½ liter vand
+  - 55 g smør
+  - 55 g hvedemel
+  - 3½ dl piskefløde
   - sky fra andefadet, skummet for fedt
-  - ½ liter færdig fond som backup, kalv eller and
+  - 1 liter færdig fond som backup, kalv eller and
   - salt og friskkværnet peber
   - ribsgelé og kulør (kan udelades)
   - "Gastrik: 150 g sukker, 2 dl rødvin og 1 dl sherryeddike"
@@ -40,9 +40,9 @@ ingredienser:
    årer af hjertet og halvér det. Leveren skal ikke i fonden. Hug vinger og
    eventuelle skrog i mindre stykker.
 
-2. **Brun ben og grøntsager.** Tænd ovnen på 200 °C. Skær to af løgene, gulerødder
-   og selleri i grove stykker. Fordel ben, indmad og grøntsager i en bradepande
-   og brun dem 40-45 minutter. Vend dem midtvejs. De skal være godt mørkebrune,
+2. **Brun ben og grøntsager.** Tænd ovnen på 200 °C. Skær fire af løgene, gulerødder
+   og selleri i grove stykker. Fordel ben, indmad og grøntsager i en bradepande,
+   eller to hvis det ligger for tæt, og brun dem 40-45 minutter. Vend dem midtvejs. De skal være godt mørkebrune,
    men ikke sorte.
 
 3. **Lav gastrikken imens.** Smelt sukkeret i en lille gryde til en lys karamel.
@@ -52,16 +52,17 @@ ingredienser:
 4. **Bind suppevisken.** Bind porretop, timian, persillestilke og laurbær sammen
    med kødsnor. Stik nellikerne i det sidste løg.
 
-5. **Kog bradepanden af med rødvin.** Flyt ben og grøntsager over i en stor
-   gryde. Hæld fedtet fra bradepanden, hæld rødvinen i, og skrab alt det brune
+5. **Kog bradepanden af med rødvin.** Flyt ben og grøntsager over i en gryde
+   på mindst 8 liter. Hæld fedtet fra bradepanden, hæld rødvinen i, og skrab alt det brune
    løs. Kog vinen ind til det halve og hæld den i gryden.
 
 6. **Kog fonden.** Tilsæt porrer i stykker, nellikeløg, peberkorn, suppevisk og
    vand, til det lige dækker. Bring langsomt i kog, skum af, og lad fonden
    simre uden låg i 2-2½ time. Den må ikke buldre.
 
-7. **Si og kog ind.** Si fonden gennem en fin si og skum fedtet af. Kog den ind
-   til ca. 1 liter. Salt ikke endnu.
+7. **Si og kog ind.** Si fonden gennem en fin si og skum fedtet af. Hæld den over
+   i den bredeste gryde, du har, og kog den ind til ca. 1¾ liter. Salt ikke
+   endnu.
 
 8. **Jævn som velouté.** Smelt smørret i en tykbundet gryde, rør melet i, og lad
    det bage ved middel varme, til det er lyst nøddebrunt. Pisk den varme fond i
@@ -78,6 +79,9 @@ ingredienser:
 
 ## Noter
 
+- **Til 8 personer:** brug godt halvdelen af det hele: 3 løg, 2 gulerødder,
+  ½ knoldselleri, 2 porrer, 3 dl rødvin, 2½ liter vand, 30 g smør, 30 g mel
+  og 2 dl fløde. Kog fonden ind til 1 liter. Gastrikken er den samme.
 - **Juster smagen til sidst.** Tilsæt lidt ad gangen og smag efter hver gang:
   - **Mangler dybde:** et par teskefulde soja. Den giver umami og farve, men
     også salt, så brug den før saltet.
@@ -89,7 +93,7 @@ ingredienser:
   - **For sød:** eddike og et nip salt.
 - **Salt til allersidst.** Fonden koges kraftigt ind, og sky og backup-fond er
   salte i forvejen. Saltes der tidligt, bliver sovsen for salt.
-- **Hav altid backup-fond klar.** Der bliver spist meget sovs juleaften. En halv
+- **Hav altid backup-fond klar.** Der bliver spist meget sovs juleaften. En
   liter færdig fond kan koges med ind, hvis der mangler mængde eller kraft.
   Brug kalvefond eller andefond, eventuelt grøntsagsfond. Oksefond er for
   kraftig og tager over. De flydende fonde fra Rema 1000 er gode.
