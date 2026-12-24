@@ -30,7 +30,7 @@ ingredienser:
   - 1 liter færdig fond som backup, kalv eller and
   - salt og friskkværnet peber
   - ribsgelé og kulør (kan udelades)
-  - "Gastrik: 150 g sukker, 2 dl rødvin og 1 dl sherryeddike"
+  - "Gastrik: 75 g sukker, 1 dl rødvin og ½ dl sherryeddike"
 ---
 
 ## Fremgangsmåde
@@ -47,7 +47,8 @@ ingredienser:
    undervejs. De skal være godt mørkebrune, men ikke sorte.
 
 3. **Lav gastrikken imens.** Kom rødvin, eddike og sukker i en lille gryde og
-   kog det ind, til det har konsistens som sirup. Stil den til side.
+   kog det ind, til det er som tynd sirup. Hold øje med den, for den lille
+   mængde brænder let på. Den bliver tykkere, når den køler af.
 
 4. **Bind suppevisken.** Bind timian, laurbærblade og persille sammen med
    kødsnor. Stik nellikerne i det løg, du holdt tilbage.

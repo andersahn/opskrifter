@@ -28,7 +28,8 @@ ingredienser:
 ## Fremgangsmåde
 
 1. **Gør anden klar.** Tag anden ud af køleskabet en times tid før. Skær
-   vingespidserne af, og tag indmad og hals ud. Gem det hele til sovsen. Dup
+   hele vingerne af ved skulderleddet, og tag indmad og hals ud. Gem det hele
+   til sovsen. Dup
    skindet tørt med køkkenrulle.
 
 2. **Læg bunden.** Skær æbler, appelsin og løg i både. Læg dem i et ildfast fad
@@ -56,7 +57,12 @@ ingredienser:
   rammer ved siden af. Mål i den tykkeste del af låret, uden at ramme benet,
   før ovnen skrues op. Den skal være omkring 70 °C. Er den ikke det, så giv den
   mere tid ved 75 °C.
-- **Vinger, hals og indmad** bruges ikke her. De brunes i en gryde og koges til
-  fond til sovsen.
+- **Vingerne skal af før stegning.** De er mest skind, sener og ben, og 75 °C
+  er for lavt til at gøre dem møre. De bliver seje, mens brystet er perfekt.
+  Brun dem til fonden sammen med hals og indmad, eller confitér dem sammen med
+  andelår.
+- **Lårene har samme problem i mindre grad.** De bliver gennemstegte, men ikke
+  møre som confit. Skær dem af og confitér dem for sig, hvis de skal være
+  lige så gode som brystet.
 - **To ænder:** Brug to fade, eller ét fad der er stort nok til, at ænderne
   ikke rører hinanden. Tiden er den samme, men mål temperaturen i begge.
