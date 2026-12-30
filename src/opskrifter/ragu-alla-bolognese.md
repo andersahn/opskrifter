@@ -16,7 +16,7 @@ ingredienser:
   - 1 stilk bladselleri
   - 3 spsk olivenolie
   - 2 tsk smør
-  - ½ glas rødvin
+  - ½ glas vin, rød eller hvid
   - 1 glas sødmælk
   - 2 spsk koncentreret tomatpuré
   - 400 g tomatpassata
@@ -42,3 +42,13 @@ ingredienser:
 5. **Tomat og simretid.** Tilsæt tomatpuré og passata. Bring sovsen i kog,
    skru ned på lavt blus, og læg låg på. Lad den simre i 2 timer, og rør i
    den ind imellem.
+
+## Noter
+
+- **Vinen:** Rød eller hvid. Hvidvin er det klassiske.
+- **Salsiccia i stedet for pancetta** giver en lidt anden smag. Tag pølsen ud
+  af tarmen, og brun den sammen med det hakkede kød.
+- **Vores yndlingsvariant, med fond:** Lav dobbelt portion af alt andet, men
+  hold tomaten på én del passata (400 g), og tilsæt én del fond (ca. 4 dl),
+  kalv eller okse. Sovsen bliver mindre tomatpræget og mere kødfuld. Brug
+  stadig godt med tomatpuré, ca. 4 spsk.
