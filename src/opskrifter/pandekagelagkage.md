@@ -59,6 +59,8 @@ ingredienser:
 7. **Servér.** Skær med en kniv, der er dyppet i varmt vand og tørret af.
    Gør det igen mellem hvert snit.
 
+![Et stykke pandekagelagkage, hvor lagene med Nutella, banan og creme med bær kan ses](/billeder/pandekagelagkage-tvaersnit.webp)
+
 ## Noter
 
 - **Mængderne er til begge lagkager tilsammen.** Halvér til én.
