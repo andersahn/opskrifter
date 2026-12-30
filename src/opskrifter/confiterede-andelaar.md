@@ -4,6 +4,8 @@ beskrivelse: Andelår saltet og trukket langsomt i andefedt, til kødet slipper 
 tid: ca. 4½ time, heraf 20 minutters arbejde
 portioner: 4 lår
 sværhedsgrad: Nem
+billede: /billeder/confiterede-andelaar.webp
+billedtekst: Confiterede andelår juleaften
 tags:
   - Jul
   - And
