@@ -18,7 +18,7 @@ ingredienser:
   - "1 kg flæskesteg med ridset svær, ribbenssteg eller kam"
   - "2 spsk groft salt"
   - "evt. lidt tørret timian"
-  - "evt. 10 laurbærblade og 1 spsk hele nelliker"
+  - "evt. et par laurbærblade og nogle hele nelliker til vandet"
   - "500 g suppeurter, løg, knoldselleri og gulerod"
   - "ca. 1 liter vand"
 ---
@@ -31,8 +31,8 @@ ingredienser:
 2. **Salt.** Gnid rigeligt salt ned mellem alle sværene, og drys evt. lidt
    timian over.
 
-3. **Sæt op.** Læg stegen på en rist over en bradepande med vand og groft
-   skårne suppeurter. Stegen skal stå helt vandret, så sværen får jævn
+3. **Sæt op.** Læg stegen på en rist over en bradepande med vand, groft
+   skårne suppeurter og evt. laurbær og nelliker. Stegen skal stå helt vandret, så sværen får jævn
    varme. Støt den med sammenkrøllet stanniol, hvis den hælder.
 
 4. **Steg.** Sæt stegen i ovnen ved 200 °C varmluft med stegetermometeret
@@ -56,9 +56,9 @@ ingredienser:
 - **Vandret steg er det vigtigste for sværen.** De steder, der ligger lavt,
   bliver seje.
 - **Utildækket hvile.** Stanniol over stegen gør sværen blød igen.
-- **Laurbær og nelliker** er den klassiske udgave: halve laurbærblade
-  mellem hver anden svær og nelliker på hver side. Laurbærbladene bliver
-  svedne og fjernes, før stegen skæres.
+- **Laurbær i vandet, ikke i sværen.** Den klassiske udgave stikker
+  laurbærblade ned mellem sværene, men de brænder bare af. I vandet giver
+  de smag til skyen og sovsen i stedet.
 - **Kernetemperatur:** 66 °C giver saftigt kød, der lige er færdigt.
   Temperaturen stiger et par grader, mens stegen hviler.
 - **Større steg:** Tiden følger vægten, ca. 35 minutter pr. ½ kg, men stol
