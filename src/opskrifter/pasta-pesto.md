@@ -17,7 +17,8 @@ ingredienser:
   - "1-2 spsk olivenolie"
   - "lidt pastavand"
   - "salt til pastavandet"
-  - "evt. frisk basilikum og revet parmesan"
+  - "revet parmesan til servering"
+  - "evt. frisk basilikum"
 ---
 
 ## Fremgangsmåde
@@ -32,8 +33,8 @@ ingredienser:
    pastavand, til saucen lægger sig om pastaen, og rør olivenolien i til
    sidst.
 
-4. **Servér.** Smag til med mere pesto, og servér med det samme, gerne med
-   frisk basilikum og revet parmesan.
+4. **Servér.** Smag til med mere pesto, og servér med det samme med revet
+   parmesan og evt. frisk basilikum.
 
 ## Noter
 
