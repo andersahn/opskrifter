@@ -7,6 +7,8 @@ sværhedsgrad: Nem
 tags:
   - Dessert
   - Bagværk
+relaterede:
+  - pandekagelagkage
 ingredienser:
   - 6 æg
   - 1 liter mælk
