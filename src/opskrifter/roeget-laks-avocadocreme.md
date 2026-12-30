@@ -4,6 +4,8 @@ beskrivelse: Rugbrødschips med avocadocreme, røget laks og tomat vendt i estra
 tid: ca. 20 minutter
 portioner: 12 stykker, forret til 4 personer
 sværhedsgrad: Nem
+billede: /billeder/roeget-laks-avocadocreme.webp
+billedtekst: Rugbrødschips med røget laks, avocadocreme og tomat med estragon
 tags:
   - Forret
   - Fingermad
