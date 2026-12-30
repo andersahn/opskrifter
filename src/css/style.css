@@ -277,7 +277,7 @@ main {
 
 /* Huskeboks: en påmindelse til os selv, som ikke må overses */
 .husk {
-  margin: 0 0 2rem;
+  margin: 1.75rem 0 2rem;
   padding: 1rem 1.25rem;
   background: var(--accent-dæmpet);
   border: 1px solid var(--accent);
