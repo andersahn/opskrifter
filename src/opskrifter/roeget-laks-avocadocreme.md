@@ -37,6 +37,8 @@ ingredienser:
 4. **Anret.** Læg laksen direkte på hver rugbrødschips, kom en lille skefuld
    avocadocreme ovenpå, og top med tomat og estragon. Krydr med salt og peber.
 
+![Røget laks med tomat og estragon anrettet på et træbræt](/billeder/roeget-laks-avocadocreme-fad.webp)
+
 ## Noter
 
 - **Laksen nederst.** Originalen lægger cremen under laksen. Jeg lægger
