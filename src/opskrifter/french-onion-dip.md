@@ -56,6 +56,11 @@ ingredienser:
 
 - **Giv løgene tid.** Jo langsommere de karamelliseres, jo mere sødme og
   dybde får dippen.
+- **Brug vand til løgene.** Det er meget nemmere at karamellisere løgene,
+  hvis de får et godt skvæt vand fra start, som får lov at koge ned. Løgene
+  bliver bløde uden at brænde på, og de tager først farve, når vandet er
+  væk. Regn med mindst 20 minutter, og spæd med lidt mere vand, hvis de
+  bliver for mørke for hurtigt.
 - **Lav den dagen før.** Dippen holder sig fint på køl og bliver kun bedre.
 - **Ikke al vinaigretten behøver at komme i.** Resten kan bruges på en salat.
 - Bygger på [Cardenaus French onion dip](https://www.gastrotools.dk/blogs/opskrifter/chips-med-french-onion-dip).
