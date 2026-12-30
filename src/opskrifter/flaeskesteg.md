@@ -15,7 +15,7 @@ relaterede:
   - andesovs-hurtig
   - roedkaal
 ingredienser:
-  - "1 kg flæskesteg med ridset svær, ribbenssteg eller kam"
+  - "1 kg flæskesteg med svær, ribbenssteg eller kam"
   - "2 spsk groft salt"
   - "evt. lidt tørret timian"
   - "evt. et par laurbærblade og nogle hele nelliker til vandet"
@@ -25,8 +25,8 @@ ingredienser:
 
 ## Fremgangsmåde
 
-1. **Ridsning.** Tjek, at sværen er ridset helt ned til kødet, og gå den
-   efter med en skarp kniv, hvis den ikke er.
+1. **Rids sværen.** Rids sværen selv med en skarp kniv, med ca. ½ cm
+   mellem snittene. Skær helt ned til kødet, men ikke ned i det.
 
 2. **Salt.** Gnid rigeligt salt ned mellem alle sværene, og drys evt. lidt
    timian over.
