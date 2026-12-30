@@ -7,6 +7,7 @@ sværhedsgrad: Nem
 billede: /billeder/pulled-pork.webp
 billedtekst: Det revne kød vendt i barbecuesauce
 tags:
+  - Simremad
   - Aftensmad
   - Svinekød
 relaterede:
