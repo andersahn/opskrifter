@@ -17,8 +17,7 @@ relaterede:
 ingredienser:
   - "500 g spaghetti eller rigatoni"
   - "250 g guanciale eller pancetta, i tern på 5-7 mm"
-  - "5 æggeblommer"
-  - "1 helt æg"
+  - "5 æggeblommer og 1 helt æg (eller 3 hele æg, hvis du ikke har noget at bruge hviderne til)"
   - "125 g pecorino romano, finrevet"
   - "2½ tsk friskkværnet sort peber"
   - "1 spsk groft salt til pastavandet"
@@ -34,7 +33,7 @@ ingredienser:
    er gyldne, men stadig lidt bløde indeni. Tag panden af varmen, og fisk
    halvdelen af ternene op til pynt.
 
-3. **Rør æggecremen.** Pisk æggeblommer og æg sammen med pecorino og peber
+3. **Rør æggecremen.** Pisk æggene sammen med pecorino og peber
    til en tyk, sandet masse. Den skal være næsten for tyk. Pastavandet
    tynder den ud senere.
 
@@ -60,6 +59,9 @@ ingredienser:
   det dominerer.
 - **Osten:** Den rigtige udgave er ren pecorino romano. Har du kun parmesan,
   så brug halvt af hver.
+- **Hele æg:** Vores italienske ven mener, at 3 hele æg er godt nok. Så
+  er der ingen hvider til overs, og cremen bliver lidt lettere og mindre
+  gul.
 - **Skiller saucen** eller bliver kornet, var panden for varm.
 - **Til 4 personer:** 400 g pasta, 200 g guanciale, 4 æggeblommer, 1 helt
   æg, 100 g pecorino og 2 tsk peber.
