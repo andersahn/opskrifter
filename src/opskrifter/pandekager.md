@@ -4,6 +4,8 @@ beskrivelse: Pandekager med kardemomme. Dobbelt portion, som rækker til en stor
 tid: ca. 1 time, heraf 30 minutters hvile
 portioner: dobbelt portion, ca. 25-30 pandekager
 sværhedsgrad: Nem
+billede: /billeder/pandekager.webp
+billedtekst: En stak pandekager
 tags:
   - Dessert
   - Bagværk
@@ -31,6 +33,8 @@ ingredienser:
 
 3. **Bag pandekagerne.** Smelt lidt smør på en varm pande, hæld dej på, og
    bag pandekagen gylden på begge sider. Rør i dejen ind imellem.
+
+![En pandekage på panden i brunet smør](/billeder/pandekager-pande.webp)
 
 ## Noter
 
