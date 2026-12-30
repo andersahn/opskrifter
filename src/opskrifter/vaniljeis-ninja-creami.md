@@ -2,7 +2,7 @@
 titel: Legeret vaniljeis til Ninja Creami
 beskrivelse: Vaniljeis på en legeret creme af æggeblommer, fløde og en hel vaniljestang. Varmet præcist med termometer og frosset i 24 timer. Fantastisk.
 tid: 20 minutter + 24 timers frysning
-portioner: 1 bøtte, ca. 5 dl
+portioner: 1 deluxe-bøtte, ca. 6½ dl
 sværhedsgrad: Middel
 billede: /billeder/vaniljeis-ninja-creami.webp
 billedtekst: Vaniljeisen lige efter kørslen i maskinen
@@ -13,11 +13,11 @@ tags:
 relaterede:
   - jordbaersorbet-ninja-creami
 ingredienser:
-  - "4 store æggeblommer"
-  - "1 spsk lys sirup eller glukosesirup"
-  - "65 g sukker"
-  - "2,4 dl piskefløde"
-  - "1,6 dl sødmælk"
+  - "5 store æggeblommer"
+  - "1 godt fyldt spsk lys sirup eller glukosesirup"
+  - "80 g sukker"
+  - "3 dl piskefløde"
+  - "2 dl sødmælk"
   - "1 vaniljestang, flækket, kornene skrabet ud"
 ---
 
@@ -54,8 +54,11 @@ ingredienser:
   af eftervarmen.
 - **Sien** fjerner vaniljestangen og de små æggeklumper, der kan være
   kommet.
-- **Fyld aldrig over MAX-stregen.** Denne mængde fylder ikke en
-  deluxe-bøtte helt op.
+- **Tilpasset deluxe-bøtten.** Mængden giver ca. 6½ dl og ender lige under
+  MAX-stregen i en deluxe-bøtte på 710 ml. Fyld aldrig over stregen. Er der
+  en sjat til overs, så lad den være.
+- **Ninjas oprindelige mængde** er lidt mindre, ca. 5 dl: 4 æggeblommer,
+  1 spsk sirup, 65 g sukker, 2,4 dl piskefløde og 1,6 dl sødmælk.
 - **Æggehviderne** kan fryses og bruges til marengs.
 - **Kilde:** Ninjas opskrift
   [Vanilla Bean Gelato](https://www.sharkninja.com/vanilla-bean-gelato/REC3543.html).
