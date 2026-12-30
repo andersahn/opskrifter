@@ -4,6 +4,8 @@ beskrivelse: Svinenakke braiseret i bouillon ved 100 °C i 8 timer, revet og ven
 tid: ca. 8½ time, heraf 8 timer i ovnen
 portioner: 4-5 personer
 sværhedsgrad: Nem
+billede: /billeder/pulled-pork.webp
+billedtekst: Det revne kød vendt i barbecuesauce
 tags:
   - Aftensmad
   - Svinekød
