@@ -1,6 +1,7 @@
 ---
 titel: Rødkål
 beskrivelse: Hjemmelavet rødkål med rødvin, balsamico, appelsin, honning og hele krydderier. Svitset først og simret mør.
+tid: op til 2½ time, mest simretid
 portioner: 1 lille rødkål, tilbehør til 8-10 personer
 sværhedsgrad: Nem
 billede: /billeder/roedkaal.webp
@@ -40,8 +41,9 @@ ingredienser:
 4. **Kom resten i.** Tilsæt de knuste krydderier, laurbærblade, kanelstang,
    salt, peber, rødvin, honning, balsamico og appelsinens saft og skal.
 
-5. **Simr og smag til.** Lad kålen simre, og smag på den undervejs. Justér
-   surt, sødt og salt, til det passer, og lad den simre, til den er der.
+5. **Simr og smag til.** Lad kålen simre i op til 2 timer, og smag på den
+   undervejs. Justér surt, sødt og salt, til det passer, og lad den simre,
+   til den er der.
 
 6. **Køl ned og kom på glas.** Lad kålen køle af, og kom den på skoldede
    sylteglas.
@@ -50,8 +52,8 @@ ingredienser:
 
 - **Smag dig frem.** Mængderne er et udgangspunkt. Mere balsamico eller
   appelsinsaft giver syre, mere honning giver sødme, og saltet samler det.
-  Der er ingen fast tid, kålen er færdig, når smag og konsistens er, som du
-  vil have den.
+  Tiden er efter smag og behag, op til 2 timer. Kålen er færdig, når smag og
+  konsistens er, som du vil have den.
 - **Andefedt:** Brug andefedt til at svitse i, eller rør en skefuld i til
   sidst. Det passer godt, når kålen skal til and.
 - **Lav den i forvejen.** Rødkålen bliver bedre af at trække et par dage, og
