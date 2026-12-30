@@ -4,6 +4,8 @@ beskrivelse: Klassisk kødsovs på okse, svin og italiensk bacon, med soffritto,
 tid: ca. 2½ time, heraf 30 minutters arbejde
 portioner: 6-8 personer
 sværhedsgrad: Nem
+billede: /billeder/ragu-alla-bolognese.webp
+billedtekst: Ragù alla bolognese på tagliatelle
 tags:
   - Pasta
   - Aftensmad
@@ -43,6 +45,8 @@ ingredienser:
    skru ned på lavt blus, og læg låg på. Lad den simre i 2 timer, og rør i
    den ind imellem.
 
+![Bolognesen i gryden, kogt godt ind](/billeder/ragu-alla-bolognese-gryde.webp)
+
 ## Noter
 
 - **Vinen:** Rød eller hvid. Hvidvin er det klassiske.
@@ -52,3 +56,5 @@ ingredienser:
   hold tomaten på én del passata (400 g), og tilsæt én del fond (ca. 4 dl),
   kalv eller okse. Sovsen bliver mindre tomatpræget og mere kødfuld. Brug
   stadig godt med tomatpuré, ca. 4 spsk.
+- **I lasagne:** Sovsen smager vildt godt i en lasagne, når den er kogt
+  godt ind.
