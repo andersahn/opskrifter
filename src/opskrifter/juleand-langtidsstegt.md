@@ -4,6 +4,8 @@ beskrivelse: Hel and stegt fem timer ved 75 grader på en bund af æbler, appels
 tid: ca. 6 timer, heraf 15 minutters arbejde
 portioner: 4-5 personer pr. and
 sværhedsgrad: Nem
+billede: /billeder/juleand-langtidsstegt.webp
+billedtekst: Den færdige and efter de sidste minutter ved 200 °C
 tags:
   - Jul
   - And
@@ -50,6 +52,10 @@ ingredienser:
 
 7. **Lad den hvile.** Tag anden ud og lad den hvile 15-20 minutter uden låg,
    før den skæres ud. Si skyen fra fadet og brug den i sovsen.
+
+![Anden efter fem timer ved 75 °C, før den får farve. Skindet er stadig lyst.](/billeder/juleand-foer-bruning.webp)
+
+Sådan ser anden ud efter de fem timer, før ovnen skrues op. Skindet er stadig lyst.
 
 ## Noter
 
