@@ -59,6 +59,15 @@ ingredienser:
       - 400 g hakkede tomater
 ```
 
+### Huskeboks
+
+Feltet `husk:` i frontmatter giver en fremhævet boks øverst i opskriften, til
+påmindelser der ikke må overses:
+
+```yaml
+husk: Ungerne spiste den ikke. Kog en portion nudler uden sovs til dem.
+```
+
 ### Links mellem opskrifter
 
 Tre måder, alle med almindelige rod-relative stier:

@@ -275,6 +275,29 @@ main {
   font-size: 0.9rem;
 }
 
+/* Huskeboks: en påmindelse til os selv, som ikke må overses */
+.husk {
+  margin: 1.75rem 0 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--accent-dæmpet);
+  border: 1px solid var(--accent);
+  border-left-width: 5px;
+  border-radius: var(--radius);
+}
+
+.husk strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.husk p {
+  margin: 0;
+}
+
 .opskrift-krop {
   display: grid;
   gap: 2.5rem;

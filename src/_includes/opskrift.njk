@@ -29,6 +29,13 @@ layout: base.njk
     </figure>
   {% endif %}
 
+  {% if husk %}
+    <aside class="husk">
+      <strong>Husk</strong>
+      <p>{{ husk | markdownInline | safe }}</p>
+    </aside>
+  {% endif %}
+
   <div class="opskrift-krop">
     {% if ingredienser %}
       <aside class="ingredienser">
