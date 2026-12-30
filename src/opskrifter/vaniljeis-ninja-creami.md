@@ -52,6 +52,11 @@ ingredienser:
 - **Rør hele tiden,** og tag kasserollen af varmen med det samme, når
   temperaturen er nået. Bunden er varmest, og cremen stiger et par grader
   af eftervarmen.
+- **Vaniljekorn i bunden:** Kornene synker, mens cremen er tynd. Rør
+  jævnligt, mens bøtten står i isbadet, og en sidste gang lige før låget
+  kommer på. Rør den også godt igennem efter 1-1½ time i fryseren, når den
+  er tyk og halvfrossen i kanten, og glat overfladen helt plan igen.
+  Maskinen blander resten op, og en RE-SPIN fordeler kornene yderligere.
 - **Sien** fjerner vaniljestangen og de små æggeklumper, der kan være
   kommet.
 - **Tilpasset deluxe-bøtten.** Mængden giver ca. 6½ dl og ender lige under
