@@ -7,6 +7,7 @@ sværhedsgrad: Nem
 billede: /billeder/ragu-alla-bolognese.webp
 billedtekst: Ragù alla bolognese på tagliatelle
 tags:
+  - Simremad
   - Pasta
   - Aftensmad
 ingredienser:
