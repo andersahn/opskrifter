@@ -10,16 +10,22 @@ tags:
   - Dessert
   - Nytår
 ingredienser:
-  - "Mousse: 300 g hvid chokolade af god kvalitet"
-  - 4½ dl piskefløde
-  - 3 pasteuriserede æggeblommer
-  - 1 tsk vaniljesukker, eller kornene fra ½ vaniljestang
-  - "Gelé: 6-8 modne passionsfrugter"
-  - 1 dl appelsinjuice eller passionsfrugtjuice
-  - 2 spsk flormelis
-  - 2 blade husblas
-  - "Knas: 100 g kiks, fx Bastogne eller Digestive"
-  - 40 g smuttede, ristede mandler
+  - gruppe: "Mousse"
+    liste:
+      - "300 g hvid chokolade af god kvalitet"
+      - "4½ dl piskefløde"
+      - "3 pasteuriserede æggeblommer"
+      - "1 tsk vaniljesukker, eller kornene fra ½ vaniljestang"
+  - gruppe: "Passionsfrugtgelé"
+    liste:
+      - "6-8 modne passionsfrugter"
+      - "1 dl appelsinjuice eller passionsfrugtjuice"
+      - "2 spsk flormelis"
+      - "2 blade husblas"
+  - gruppe: "Knas"
+    liste:
+      - "100 g kiks, fx Bastogne eller Digestive"
+      - "40 g smuttede, ristede mandler"
 ---
 
 ## Fremgangsmåde

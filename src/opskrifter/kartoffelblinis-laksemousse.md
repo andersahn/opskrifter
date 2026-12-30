@@ -14,21 +14,27 @@ tags:
 relaterede:
   - roeget-laks-avocadocreme
 ingredienser:
-  - "Blinis: 350 g kartofler, kogt møre og kølet af"
-  - 150 g cremefraiche 38 %
-  - 2 æg, delt i hvider og blommer
-  - 40 g hvedemel
-  - 1 knivspids bagepulver
-  - salt og friskkværnet peber
-  - 1 spsk smør til stegning
-  - "Laksemousse: 125 g varmrøget laks"
-  - 1 spsk mayonnaise
-  - ½ dl cremefraiche 38 %
-  - ½ dl fintklippet purløg
-  - 1 økologisk citron, saft og lidt revet skal
-  - salt og friskkværnet peber
-  - "Til anretning: 1 håndfuld frisk dild"
-  - evt. 2 spsk stenbiderrogn eller ørredrogn
+  - gruppe: "Blinis"
+    liste:
+      - "350 g kartofler, kogt møre og kølet af"
+      - "150 g cremefraiche 38 %"
+      - "2 æg, delt i hvider og blommer"
+      - "40 g hvedemel"
+      - "1 knivspids bagepulver"
+      - "salt og friskkværnet peber"
+      - "1 spsk smør til stegning"
+  - gruppe: "Laksemousse"
+    liste:
+      - "125 g varmrøget laks"
+      - "1 spsk mayonnaise"
+      - "½ dl cremefraiche 38 %"
+      - "½ dl fintklippet purløg"
+      - "1 økologisk citron, saft og lidt revet skal"
+      - "salt og friskkværnet peber"
+  - gruppe: "Til anretning"
+    liste:
+      - "1 håndfuld frisk dild"
+      - "evt. 2 spsk stenbiderrogn eller ørredrogn"
 ---
 
 ## Fremgangsmåde

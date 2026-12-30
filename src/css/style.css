@@ -307,9 +307,23 @@ main {
   font-size: 1.15rem;
 }
 
+/* Hver gruppe får sin egen kasse inde i den store, så man kan se,
+   hvilke ingredienser der hører sammen (fx den sovs der skal ganges op). */
+.ingrediens-gruppe {
+  margin-top: 0.9rem;
+  padding: 0.8rem 0.9rem 0.9rem;
+  background: var(--papir);
+  border: 1px solid var(--streg);
+  border-left: 3px solid var(--accent);
+  border-radius: calc(var(--radius) * 0.6);
+}
+
 .ingredienser h3 {
-  margin: 1.25rem 0 0.4rem;
-  font-size: 0.95rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
 .ingredienser ul {
