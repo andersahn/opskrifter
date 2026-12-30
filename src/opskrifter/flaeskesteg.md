@@ -16,7 +16,7 @@ relaterede:
   - roedkaal
 ingredienser:
   - "1 kg flæskesteg med svær, ribbenssteg eller kam"
-  - "2 spsk groft salt"
+  - "2 spsk fint salt"
   - "evt. lidt tørret timian"
   - "evt. et par laurbærblade og nogle hele nelliker til vandet"
   - "500 g suppeurter, løg, knoldselleri og gulerod"
@@ -28,12 +28,13 @@ ingredienser:
 1. **Rids sværen.** Rids sværen selv med en skarp kniv, med ca. ½ cm
    mellem snittene. Skær helt ned til kødet, men ikke ned i det.
 
-2. **Salt.** Gnid rigeligt salt ned mellem alle sværene, og drys evt. lidt
+2. **Salt.** Gnid rigeligt fint salt ned mellem alle sværene, og drys evt. lidt
    timian over.
 
 3. **Sæt op.** Læg stegen på en rist over en bradepande med vand, groft
    skårne suppeurter og evt. laurbær og nelliker. Stegen skal stå helt vandret, så sværen får jævn
-   varme. Støt den med sammenkrøllet stanniol, hvis den hælder.
+   varme. Står den skævt, så krøl stanniol sammen til en kugle, og
+   læg den under den lave side, til stegen står lige.
 
 4. **Steg.** Sæt stegen i ovnen ved 200 °C varmluft med stegetermometeret
    midt i kødet. Regn med ca. 35 minutter pr. ½ kg, og tag den ud ved en
@@ -53,8 +54,10 @@ ingredienser:
   [hurtig andesovs med rødvin](/opskrifter/andesovs-hurtig/), bare med skyen
   fra flæskestegen i stedet for andeskyen. Rødvinen reduceres, og sovsen
   smages til på samme måde.
-- **Vandret steg er det vigtigste for sværen.** De steder, der ligger lavt,
-  bliver seje.
+- **Lige steg giver gode svær.** De steder, der ligger lavt, bliver seje.
+  En klump sammenkrøllet stanniol under den lave side retter stegen op.
+- **Fint salt,** ikke groft. Det kommer helt ned mellem sværene og sidder
+  jævnt.
 - **Utildækket hvile.** Stanniol over stegen gør sværen blød igen.
 - **Laurbær i vandet, ikke i sværen.** Den klassiske udgave stikker
   laurbærblade ned mellem sværene, men de brænder bare af. I vandet giver
