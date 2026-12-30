@@ -1,0 +1,48 @@
+---
+titel: Røget laks med estragon, tomat og avocadocreme
+beskrivelse: Rugbrødschips med avocadocreme, røget laks og tomat vendt i estragondressing. Nem forret eller fingermad.
+tid: ca. 20 minutter
+portioner: 12 stykker, forret til 4 personer
+sværhedsgrad: Nem
+tags:
+  - Forret
+  - Fingermad
+  - Fisk
+ingredienser:
+  - 250 g røget laks
+  - 2 tomater
+  - ¼ dl olivenolie
+  - ¼ dl balsamicoeddike
+  - 1 tsk fint rørsukker
+  - 4 spsk frisk estragon, hakket
+  - 12 små rugbrødschips
+  - salt og friskkværnet peber
+  - "Avocadocreme: 1 moden avocado, 3 spsk cremefraiche 38 % og saft af ½ lime"
+---
+
+## Fremgangsmåde
+
+1. **Skær laksen.** Del laksen i 12 stykker, ét til hver chips.
+
+2. **Lav tomatblandingen.** Skær tomaterne i fine terninger og fjern kernerne.
+   Rør olie og eddike sammen, og smag til med salt, peber og sukker. Vend
+   tomat og estragon i dressingen.
+
+3. **Blend avocadocremen.** Tag kødet ud af avocadoen og blend det med
+   cremefraiche og limesaft, gerne med en stavblender. Smag til med salt og
+   peber.
+
+4. **Anret.** Læg en lille skefuld avocadocreme på hver rugbrødschips, læg
+   laks ovenpå, og top med tomat og estragon. Krydr med salt og peber.
+
+## Noter
+
+- **Anret lige før servering.** Chipsene bliver bløde af cremen, hvis de står
+  længe. Laks, tomatblanding og creme kan gøres klar i forvejen og stå koldt
+  hver for sig.
+- **Avocadocremen bliver brun,** hvis den står længe. Limesaften bremser det,
+  og film direkte ned på overfladen hjælper.
+- **Ingen rugbrødschips:** Rist meget tynde skiver rugbrød i ovnen, til de er
+  sprøde.
+- Bygger på [Spis Bedres opskrift](https://spisbedre.dk/opskrifter/roget-laks-med-estragon-tomat-og-avocadocreme)
+  af Camilla Zarah Lawes.
