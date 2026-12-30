@@ -1,7 +1,7 @@
 ---
 titel: Lasagne
 beskrivelse: Hjemmelavet lasagne med kødsovs, ostesovs med cheddar og parmesan og en sprød top. Vi laver den gerne med tre gange så meget bechamel.
-tid: ca. 1 time
+tid: ca. 1 time, hvis man er hurtig
 portioner: 2-3 personer
 sværhedsgrad: Nem
 billede: /billeder/lasagne.webp
@@ -63,7 +63,10 @@ ingredienser:
   brugt på billedet.
 - **Mængderne er små.** Grundopskriften er til 2-3 personer. Fordobl eller
   tredobl til et stort fad.
-- **Med bolognese:** Brug ragù alla bolognese som kødsovs, når den er kogt
-  godt ind.
+- **Hverdag eller weekend:** Kødsovsen her er den hurtige, og lasagnen står
+  på bordet på ca. 1 time, hvis man er hurtig. Vil man virkelig kræse, fx i
+  weekenden, så brug [ragù alla bolognese](/opskrifter/ragu-alla-bolognese/)
+  som kødsovs. Den har flere detaljer og noter, og den skal være kogt godt
+  ind.
 - **Salat til:** Et salathoved vendt i en dressing af 1 tsk dijonsennep,
   1 spsk hvidvinseddike og lidt olivenolie.
