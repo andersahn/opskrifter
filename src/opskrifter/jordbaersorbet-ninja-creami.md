@@ -8,7 +8,8 @@ tags:
   - Is
   - Dessert
   - Ninja Creami
-# billede: /billeder/jordbaersorbet.webp
+billede: /billeder/jordbaersorbet.webp
+billedtekst: Sorbeten lige efter kørslen i maskinen
 ingredienser:
   - 1200 g jordbær, friske eller frosne (3 poser à 400 g)
   - 250 g sukker (op til 300 g hvis bærrene er syrlige)
