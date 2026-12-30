@@ -4,6 +4,8 @@ beskrivelse: Æltet brød med havregryn, grahamsmel og lidt honning. Hæver halv
 tid: ca. 2 timer og 10 minutter
 portioner: 1 brød
 sværhedsgrad: Nem
+billede: /billeder/hverdagsbroed-med-havregryn.webp
+billedtekst: Hverdagsbrødet på risten
 tags:
   - Brød
 relaterede:

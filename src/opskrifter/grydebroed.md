@@ -4,6 +4,8 @@ beskrivelse: Rørt dej med kærnemælk og lidt rugmel, hævet to timer og bagt i
 tid: ca. 2 timer og 45 minutter, heraf 10 minutters arbejde
 portioner: 1 brød
 sværhedsgrad: Nem
+billede: /billeder/grydebroed.webp
+billedtekst: Grydebrødet lige ud af gryden
 tags:
   - Brød
 relaterede:
