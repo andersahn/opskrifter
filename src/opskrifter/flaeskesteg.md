@@ -58,6 +58,12 @@ ingredienser:
   En klump sammenkrøllet stanniol under den lave side retter stegen op.
 - **Fint salt,** ikke groft. Det kommer helt ned mellem sværene og sidder
   jævnt.
+- **Hvis sværen går galt:** Skær hele sværen af stegen, mens stegen
+  hviler, og skær den i strimler på en eller to svær. Læg dem på en rist
+  eller bageplade med sværsiden op, og giv dem 5-10 minutter ved 250 °C
+  eller under grillen, til de bobler op og er sprøde. Hold øje hele tiden.
+  Strimlerne ligger fladt og bliver sprøde hele vejen rundt, hvor en hel
+  svær bliver ujævn.
 - **Utildækket hvile.** Stanniol over stegen gør sværen blød igen.
 - **Laurbær i vandet, ikke i sværen.** Den klassiske udgave stikker
   laurbærblade ned mellem sværene, men de brænder bare af. I vandet giver
