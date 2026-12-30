@@ -107,5 +107,6 @@ ingredienser:
   De bliver kun bedre.
 - **Tjek mørheden.** Kæberne er færdige, når en gaffel glider igennem uden
   modstand. Giv dem en halv time mere, hvis de er store.
-- **Kilde:** Meyers' opskrift på braiserede svinekæber. De smørglaserede
-  gulerødder er vores eget tilbehør.
+- **Kilde:** Meyers'
+  [Braiserede svinekæber](https://meyers.dk/opskrifter/svinekaeber-braiserede-i-oel).
+  De smørglaserede gulerødder er vores eget tilbehør.
