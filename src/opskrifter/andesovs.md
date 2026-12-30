@@ -82,6 +82,9 @@ ingredienser:
 
 ## Noter
 
+- **Hvor meget sovs:** 2 liter til 14 personer er 1,4 dl pr. person. Juleaften
+  lavede jeg 3 liter til 14, og der var meget til overs. Det er bedre end at
+  have for lidt, men 2-2½ liter rækker.
 - **Til 8 personer:** 3 løg, 2 gulerødder, ½ knoldselleri, 2 porrer,
   5-6 nelliker, 8-10 peberkorn, suppevisk af 3-4 kviste timian, 2-3
   laurbærblade og 3-4 stængler persille, 3 dl rødvin, 2½ liter vand, 2 spsk
