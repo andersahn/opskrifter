@@ -24,6 +24,8 @@ ingredienser:
 
 ## Fremgangsmåde
 
+### Dagen før
+
 1. **Smelt chokoladen.** Hak den hvide chokolade helt fint og kom den i en
    skål. Varm 1½ dl af fløden op til 80-85 °C, lige under kogepunktet, og hæld
    den over chokoladen. Lad det stå 2 minutter, og rør så, til chokoladen er
@@ -50,8 +52,12 @@ ingredienser:
 7. **Hæld gelé på.** Lad geléen køle, til den er lunken. Hæld et tyndt lag
    over hver mousse, og stil glassene tilbage i køleskabet til næste dag.
 
-8. **Servér.** Knus kiksene groft, hak mandlerne, og bland det. Tag glassene
-   ud lige før servering, og drys en skefuld knas på toppen.
+### På dagen
+
+1. **Lav knaset.** Knus kiksene groft, hak mandlerne, og bland det.
+
+2. **Servér.** Tag glassene ud af køleskabet lige før servering, drys en
+   skefuld knas på toppen, og pynt.
 
 ## Noter
 
