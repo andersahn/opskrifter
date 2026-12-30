@@ -12,28 +12,34 @@ tags:
 relaterede:
   - ragu-alla-bolognese
 ingredienser:
-  - "Kødsovs: 1 spsk olivenolie"
-  - 1 stor gulerod, revet
-  - ½ stort løg, revet
-  - 2 fed hvidløg, knust
-  - 300 g hakket oksekød
-  - 2 knivspidser tørret oregano
-  - 1 spsk tomatpuré
-  - 1 spsk worcestershiresauce
-  - 1 laurbærblad
-  - 2 tsk rødvin
-  - 1 dåse hakkede tomater (400 g)
-  - ½ dl mælk
-  - salt og friskkværnet peber
-  - "Ostesovs: 25 g smør"
-  - 25 g hvedemel
-  - 3 dl mælk
-  - 1 knivspids revet muskatnød
-  - 60 g revet cheddar
-  - 30 g revet parmesan
-  - "Samling: 6 tørre lasagneplader, der ikke skal forkoges"
-  - ekstra parmesan til toppen
-  - tørret oregano til at drysse over
+  - gruppe: "Kødsovs"
+    liste:
+      - "1 spsk olivenolie"
+      - "1 stor gulerod, revet"
+      - "½ stort løg, revet"
+      - "2 fed hvidløg, knust"
+      - "300 g hakket oksekød"
+      - "2 knivspidser tørret oregano"
+      - "1 spsk tomatpuré"
+      - "1 spsk worcestershiresauce"
+      - "1 laurbærblad"
+      - "2 tsk rødvin"
+      - "1 dåse hakkede tomater (400 g)"
+      - "½ dl mælk"
+      - "salt og friskkværnet peber"
+  - gruppe: "Ostesovs (bechamel)"
+    liste:
+      - "25 g smør"
+      - "25 g hvedemel"
+      - "3 dl mælk"
+      - "1 knivspids revet muskatnød"
+      - "60 g revet cheddar"
+      - "30 g revet parmesan"
+  - gruppe: "Samling"
+    liste:
+      - "6 tørre lasagneplader, der ikke skal forkoges"
+      - "ekstra parmesan til toppen"
+      - "tørret oregano til at drysse over"
 ---
 
 ## Fremgangsmåde
@@ -57,7 +63,7 @@ ingredienser:
 ## Noter
 
 - **Tre gange bechamel:** Til vores smag laver vi ofte ca. tre gange så meget
-  ostesovs: 75 g smør, 75 g mel, 9 dl mælk, 180 g cheddar og 90 g parmesan.
+  ostesovs, altså hele kassen "Ostesovs (bechamel)" gange tre: 75 g smør, 75 g mel, 9 dl mælk, 180 g cheddar og 90 g parmesan.
   Det er noget værre gris, og det er godt.
 - **Hjemmelavede lasagneplader** gør den endnu bedre. Det er dem, der er
   brugt på billedet.

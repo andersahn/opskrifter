@@ -38,6 +38,8 @@ ingredienser:
    til hver. Steg dem i smør og lidt olie lidt under middelvarme i 10-15
    minutter. Vend dem undervejs, til de har stegeskorpe på begge sider.
 
+![Frikadeller på panden i rigeligt smør](/billeder/frikadeller-pande.webp)
+
 ## Noter
 
 - **Rør farsen sej, og lad den hvile.** Saltet får kødet til at binde

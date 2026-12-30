@@ -11,20 +11,26 @@ relaterede:
   - burgerdressing
   - mayonnaise
 ingredienser:
-  - "Karamelliserede løg: 2 skalotteløg, finthakkede"
-  - olivenolie til stegning
-  - 1 nip salt
-  - 2 spsk hvidvinseddike, gerne chardonnay
-  - "Vinaigrette: 2 spsk hvidvinseddike"
-  - 2-3 tsk grov sennep
-  - 6 spsk olivenolie
-  - salt og friskkværnet peber
-  - "Dip: 200 g cremefraiche 38 %"
-  - 1 håndfuld purløg, finthakket
-  - 1 tsk løgpulver
-  - 1 tsk hvidløgspulver
-  - salt og friskkværnet peber
-  - chips til servering
+  - gruppe: "Karamelliserede løg"
+    liste:
+      - "2 skalotteløg, finthakkede"
+      - "olivenolie til stegning"
+      - "1 nip salt"
+      - "2 spsk hvidvinseddike, gerne chardonnay"
+  - gruppe: "Vinaigrette"
+    liste:
+      - "2 spsk hvidvinseddike"
+      - "2-3 tsk grov sennep"
+      - "6 spsk olivenolie"
+      - "salt og friskkværnet peber"
+  - gruppe: "Dip"
+    liste:
+      - "200 g cremefraiche 38 %"
+      - "1 håndfuld purløg, finthakket"
+      - "1 tsk løgpulver"
+      - "1 tsk hvidløgspulver"
+      - "salt og friskkværnet peber"
+      - "chips til servering"
 ---
 
 ## Fremgangsmåde

@@ -34,10 +34,12 @@ layout: base.njk
       <aside class="ingredienser">
         <h2>Ingredienser</h2>
         {% for gruppe in ingredienser | grupper %}
-          {% if gruppe.gruppe %}<h3>{{ gruppe.gruppe }}</h3>{% endif %}
-          <ul>
-            {% for i in gruppe.liste %}<li>{{ i | markdownInline | safe }}</li>{% endfor %}
-          </ul>
+          <div class="{% if gruppe.gruppe %}ingrediens-gruppe{% endif %}">
+            {% if gruppe.gruppe %}<h3>{{ gruppe.gruppe }}</h3>{% endif %}
+            <ul>
+              {% for i in gruppe.liste %}<li>{{ i | markdownInline | safe }}</li>{% endfor %}
+            </ul>
+          </div>
         {% endfor %}
       </aside>
     {% endif %}

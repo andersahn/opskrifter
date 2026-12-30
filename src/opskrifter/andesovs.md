@@ -13,24 +13,32 @@ relaterede:
   - juleand-langtidsstegt
   - confiterede-andelaar
 ingredienser:
-  - vinger, hals, hjerte og krås fra 2-4 ænder, plus skrog hvis ænderne er skåret ud
-  - 5 store løg
-  - 4 gulerødder
-  - 1 lille knoldselleri
-  - 4 porrer
-  - 8-10 hele nelliker
-  - 15 hele peberkorn
-  - 1 suppevisk af 6 kviste timian, 4 laurbærblade og 6 stængler persille
-  - 5 dl rødvin til fonden
-  - 4-4½ liter vand
-  - 3½ spsk smør (ca. 50 g)
-  - 3½ spsk hvedemel (ca. 30 g)
-  - 3½ dl piskefløde
-  - sky fra andefadet, skummet for fedt
-  - 1 liter færdig fond som backup, kalv eller and
-  - salt og friskkværnet peber
-  - ribsgelé og kulør (kan udelades)
-  - "Gastrik: 75 g sukker, 1 dl rødvin og ½ dl sherryeddike"
+  - gruppe: "Fond"
+    liste:
+      - "vinger, hals, hjerte og krås fra 2-4 ænder, plus skrog hvis ænderne er skåret ud"
+      - "5 store løg"
+      - "4 gulerødder"
+      - "1 lille knoldselleri"
+      - "4 porrer"
+      - "8-10 hele nelliker"
+      - "15 hele peberkorn"
+      - "1 suppevisk af 6 kviste timian, 4 laurbærblade og 6 stængler persille"
+      - "5 dl rødvin"
+      - "4-4½ liter vand"
+  - gruppe: "Sovs"
+    liste:
+      - "3½ spsk smør (ca. 50 g)"
+      - "3½ spsk hvedemel (ca. 30 g)"
+      - "3½ dl piskefløde"
+      - "sky fra andefadet, skummet for fedt"
+      - "1 liter færdig fond som backup, kalv eller and"
+      - "salt og friskkværnet peber"
+      - "ribsgelé og kulør (kan udelades)"
+  - gruppe: "Gastrik"
+    liste:
+      - "75 g sukker"
+      - "1 dl rødvin"
+      - "½ dl sherryeddike"
 ---
 
 ## Fremgangsmåde

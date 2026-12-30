@@ -11,15 +11,22 @@ tags:
   - Fingermad
   - Fisk
 ingredienser:
-  - 250 g røget laks
-  - 2 tomater
-  - ¼ dl olivenolie
-  - ¼ dl balsamicoeddike
-  - 1 tsk fint rørsukker
-  - 4 spsk frisk estragon, hakket
-  - 12 små rugbrødschips
-  - salt og friskkværnet peber
-  - "Avocadocreme: 1 moden avocado, 3 spsk cremefraiche 38 % og saft af ½ lime"
+  - gruppe: "Laks og tomat"
+    liste:
+      - "250 g røget laks"
+      - "2 tomater"
+      - "¼ dl olivenolie"
+      - "¼ dl balsamicoeddike"
+      - "1 tsk fint rørsukker"
+      - "4 spsk frisk estragon, hakket"
+      - "12 små rugbrødschips"
+      - "salt og friskkværnet peber"
+  - gruppe: "Avocadocreme"
+    liste:
+      - "1 moden avocado"
+      - "3 spsk cremefraiche 38 %"
+      - "saft af ½ lime"
+      - "salt og peber"
 ---
 
 ## Fremgangsmåde
