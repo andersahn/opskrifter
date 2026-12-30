@@ -4,6 +4,8 @@ beskrivelse: Japanske stegte nudler med sprøde flæskestrimler, spidskål og gu
 tid: ca. 25 minutter
 portioner: 5 personer
 sværhedsgrad: Nem
+billede: /billeder/yakisoba.webp
+billedtekst: Nudlerne på tallerkenen
 husk: Ingen af ungerne gad spise den, men vi andre kunne godt lide den. Del nudlerne i to portioner, og steg den ene uden sovs til børnene.
 tags:
   - Aftensmad
