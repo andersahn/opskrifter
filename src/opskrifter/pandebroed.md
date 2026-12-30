@@ -56,7 +56,7 @@ ingredienser:
 
 ## Noter
 
-- **Varmen:** Trin 6 af 9 på vores komfur, og ned på 5, hvis brødet bliver
+- **Varmen:** Trin 6 på vores komfur, og ned på 5, hvis brødet bliver
   for mørkt, før det er bagt igennem.
 - **Salt:** 1½ tsk er det, vi bruger. Det kan gå op til 2 tsk.
 - **Temperaturen:** Væsken må ikke være over 35 °C, når den møder gæren,
