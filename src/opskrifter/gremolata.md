@@ -4,6 +4,8 @@ beskrivelse: Milanesisk drys af citronskal, persille og hvidløg. Laves lige fø
 tid: 5 minutter
 portioner: 6 personer som drys
 sværhedsgrad: Nem
+billede: /billeder/gremolata.webp
+billedtekst: Finthakket persille med citronskal og hvidløg
 tags:
   - Dip og dressing
   - Tilbehør
